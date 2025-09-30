@@ -1,0 +1,74 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color:lightgray;
+    color:cyan;
+    line-height: 1.8;
+    background-image: url("ba.jpg");
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+
+}
+header{
+    font-family:Arial, Helvetica, sans-serif;
+    
+    color:cyan;
+    padding:50px;
+    text-align:center;
+}
+header h1{
+    color:cyan;
+    margin:10px;
+}
+nav a {
+    color:white;
+    margin: 0 20px;
+    font-weight:bolder;
+    color:white;
+    font-size:larger;
+    
+}
+section{
+    padding:3rem;
+    max-width: 800px;
+    margin:auto;
+    color:white;
+    font-weight: bolder;
+    font-size: larger;
+}
+section h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-weight:bolder;
+    color:darkcyan;
+    font-size:larger ;
+    background-color: white;
+    
+}
+section h3{
+    color:darkkhaki;
+}
+ul{
+
+    display: flex;
+    gap:15px;
+    color:lightcyan;
+    font-size:larger;
+}
+li{
+
+    color:white;
+    padding:12px;
+    font-size: larger;
+}
+footer{
+    text-align:center;
+    background-color:cornsilk;
+    color:coral;
+    font-size: larger;
+}
+
+
+
+
